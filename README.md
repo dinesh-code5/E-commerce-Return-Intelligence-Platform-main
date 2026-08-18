@@ -214,5 +214,5 @@ streamlit run app.py
 ---
 
 <div align="center">
-  <sub>Built by <strong>Harshit Gupta</strong> · Bridging Data Science & Business Operations</sub>
+  <sub>Built by <strong>Dinesh Nawani</strong> · Bridging Data Science & Business Operations</sub>
 </div>
